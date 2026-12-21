@@ -1,0 +1,295 @@
+{
+ "what": "expected sizes, counts and SHA-256 of the data the runs read; checked by scripts/verify_data.py",
+ "layout": {
+  "dev": "DATA_DIR/dev/{train,dev}/{tokens.bin,offsets.npy,sessions.jsonl.gz,stats.json}, DATA_DIR/dev/tokenizer/tokenizer.json",
+  "extra": "DATA_DIR/extra/<subset>/{sessions.jsonl.gz,stats.json} (data_pipeline/build_extra.py)",
+  "store": "DATA_DIR/store/<subset>/{tokens.bin,offsets.npy,ids.txt,meta.json} (ladder/tokenize_extra.py)"
+ },
+ "extra": {
+  "a": {
+   "sessions": 34803,
+   "tokens": 1260739623,
+   "bytes": 4881260777,
+   "tokens_bin_bytes": 5042958492,
+   "offsets_sha256": "12808bf32d60d5dce868dd255d621750b09c0109b81dfe4712758f10001d4cce",
+   "stats_json": {
+    "sessions": 34803,
+    "tokens": 1260739615,
+    "bytes": 4881260777,
+    "removed": 8
+   }
+  },
+  "b1": {
+   "sessions": 72219,
+   "tokens": 3758377970,
+   "bytes": 14906858507,
+   "tokens_bin_bytes": 15033511880,
+   "offsets_sha256": "728304378f1dab51faa391dd8952cf7a93eb38dd79d35c6fcd2a70014f56bf3e",
+   "stats_json": {
+    "sessions": 72219,
+    "tokens": 3758377969,
+    "bytes": 14906858507,
+    "removed": 1
+   }
+  },
+  "b2": {
+   "sessions": 38841,
+   "tokens": 2455561958,
+   "bytes": 9447110792,
+   "tokens_bin_bytes": 9822247832,
+   "offsets_sha256": "3d3cb06a61629b2b07e9da60ea17af3bd25a6cce166e0795eb4c8303dfb69e44",
+   "stats_json": {
+    "sessions": 38841,
+    "tokens": 2455561958,
+    "bytes": 9447110792,
+    "removed": null
+   }
+  },
+  "b3": {
+   "sessions": 37571,
+   "tokens": 2021609351,
+   "bytes": 7809391194,
+   "tokens_bin_bytes": 8086437404,
+   "offsets_sha256": "cc5e54173bee4d10bba3879e5c8a7715357f8a9bb1a6a40522b8bc2b2ee07604",
+   "stats_json": {
+    "sessions": 37571,
+    "tokens": 2021609351,
+    "bytes": 7809391194,
+    "removed": null
+   }
+  },
+  "b4": {
+   "sessions": 24042,
+   "tokens": 1969369701,
+   "bytes": 7687380989,
+   "tokens_bin_bytes": 7877478804,
+   "offsets_sha256": "99208941c87b81601b869517aa6f9445b9da6f01c147895e29ebf842ec80f92e",
+   "stats_json": {
+    "sessions": 24042,
+    "tokens": 1969369701,
+    "bytes": 7687380989,
+    "removed": null
+   }
+  },
+  "b5": {
+   "sessions": 38181,
+   "tokens": 2188818555,
+   "bytes": 8996202854,
+   "tokens_bin_bytes": 8755274220,
+   "offsets_sha256": "951425fdab7b8dd6d955cd93e9a9a570c7467ded96dbc91031baace7aa88036e",
+   "stats_json": {
+    "sessions": 38181,
+    "tokens": 2188818555,
+    "bytes": 8996202854,
+    "removed": null
+   }
+  },
+  "c1": {
+   "sessions": 33075,
+   "tokens": 2224209375,
+   "bytes": 8817022220,
+   "tokens_bin_bytes": 8896837500,
+   "offsets_sha256": "b52ebf280f196f8cfda19df3829d4ec3c3c0baac56d906f7c8da0731675f5e7c",
+   "stats_json": {
+    "sessions": 33075,
+    "tokens": 2224209371,
+    "bytes": 8817022220,
+    "removed": 4
+   }
+  },
+  "c2": {
+   "sessions": 96752,
+   "tokens": 4007834992,
+   "bytes": 16040781542,
+   "tokens_bin_bytes": 16031339968,
+   "offsets_sha256": "d9f08dba925d82a63a5f3ebb183a236c67bb9b728ec296cfe40f0f7a0b336e0d",
+   "stats_json": {
+    "sessions": 96752,
+    "tokens": 4007834981,
+    "bytes": 16040781542,
+    "removed": 11
+   }
+  },
+  "c3": {
+   "sessions": 92609,
+   "tokens": 3073850529,
+   "bytes": 11468106837,
+   "tokens_bin_bytes": 12295402116,
+   "offsets_sha256": "4292d1b768a4218c16d0a27c445e7eac611039f3449810a6ec5909d8c5a651b2",
+   "stats_json": {
+    "sessions": 92609,
+    "tokens": 3073850514,
+    "bytes": 11468106837,
+    "removed": 15
+   }
+  },
+  "c4": {
+   "sessions": 104161,
+   "tokens": 6912903863,
+   "bytes": 26018847260,
+   "tokens_bin_bytes": 27651615452,
+   "offsets_sha256": "8305fbeddf9f3ace20a8b0b11d0d934f6fcc9aa8a314baece7898b446d620453",
+   "stats_json": {
+    "sessions": 104161,
+    "tokens": 6912903832,
+    "bytes": 26018847260,
+    "removed": 31
+   }
+  },
+  "c5": {
+   "sessions": 100051,
+   "tokens": 3808028471,
+   "bytes": 14948178959,
+   "tokens_bin_bytes": 15232113884,
+   "offsets_sha256": "f73a96f7f4118792f32bd89e5dcbc854a40ca44cb3870f806afe80ac4ba051ec",
+   "stats_json": {
+    "sessions": 100051,
+    "tokens": 3808028452,
+    "bytes": 14948178959,
+    "removed": 19
+   }
+  },
+  "c6": {
+   "sessions": 34353,
+   "tokens": 2462487605,
+   "bytes": 9640126110,
+   "tokens_bin_bytes": 9849950420,
+   "offsets_sha256": "acd82b5fdb0d1ad25b2da686276397e5c553d8b44a8b108dea12038b8ace6be7",
+   "stats_json": {
+    "sessions": 34353,
+    "tokens": 2462487601,
+    "bytes": 9640126110,
+    "removed": 4
+   }
+  },
+  "c7": {
+   "sessions": 98519,
+   "tokens": 3825854926,
+   "bytes": 15377439097,
+   "tokens_bin_bytes": 15303419704,
+   "offsets_sha256": "e5eca519c56b9549cebcd8044d71d73159d4c86df5131101c0be2fee23b622dc",
+   "stats_json": {
+    "sessions": 98519,
+    "tokens": 3825854910,
+    "bytes": 15377439097,
+    "removed": 16
+   }
+  },
+  "c8": {
+   "sessions": 44362,
+   "tokens": 2688175088,
+   "bytes": 10602397400,
+   "tokens_bin_bytes": 10752700352,
+   "offsets_sha256": "2f56d5ead1d3f0be7aa1530e565e1b7bb969a5c94f56e812ca30c8f929dd8792",
+   "stats_json": {
+    "sessions": 44362,
+    "tokens": 2688175079,
+    "bytes": 10602397400,
+    "removed": 9
+   }
+  },
+  "c9": {
+   "sessions": 19936,
+   "tokens": 1600154231,
+   "bytes": 6409572758,
+   "tokens_bin_bytes": 6400616924,
+   "offsets_sha256": "4968c8f0c20c1e332eb340e4b5dc34ec433acd39a7a633f663bc069c2be820fb",
+   "stats_json": {
+    "sessions": 19936,
+    "tokens": 1600154230,
+    "bytes": 6409572758,
+    "removed": 1
+   }
+  },
+  "c10": {
+   "sessions": 74727,
+   "tokens": 4754353287,
+   "bytes": 18773127424,
+   "tokens_bin_bytes": 19017413148,
+   "offsets_sha256": "bfd255a7348b91dea88e4d6219446e75077cebf78d283acf372dbb3472164783",
+   "stats_json": {
+    "sessions": 74727,
+    "tokens": 4754353282,
+    "bytes": 18773127424,
+    "removed": 5
+   }
+  },
+  "c11": {
+   "sessions": 31700,
+   "tokens": 3890169731,
+   "bytes": 15512102254,
+   "tokens_bin_bytes": 15560678924,
+   "offsets_sha256": "6dfbb1b224533074e80d32dabfc49de9e3ce1a188639b1c939c687b54def7ef2",
+   "stats_json": {
+    "sessions": 31700,
+    "tokens": 3890169728,
+    "bytes": 15512102254,
+    "removed": 3
+   }
+  },
+  "c12": {
+   "sessions": 100660,
+   "tokens": 5249493704,
+   "bytes": 20884376924,
+   "tokens_bin_bytes": 20997974816,
+   "offsets_sha256": "f56f8bc0d756f4c1080022a64f73b61904641cc3af69148bc6349fc17539e71f",
+   "stats_json": {
+    "sessions": 100660,
+    "tokens": 5249493691,
+    "bytes": 20884376924,
+    "removed": 13
+   }
+  },
+  "d1": {
+   "sessions": 547005,
+   "tokens": 2810045214,
+   "bytes": 10457167605,
+   "tokens_bin_bytes": 11240180856,
+   "offsets_sha256": "c97053a6c3f244586b626025c45197d22d59e374d46d41dc38e7ffe9ff947bea",
+   "stats_json": {
+    "sessions": 547005,
+    "tokens": 2810045214,
+    "bytes": 10457167605,
+    "removed": null
+   }
+  },
+  "d2": {
+   "sessions": 84957,
+   "tokens": 1621042580,
+   "bytes": 7945598711,
+   "tokens_bin_bytes": 6484170320,
+   "offsets_sha256": "1d94698dea94e17967129b9a766dcbec8e5aef0de621454f2a52c3ac4a9bc231",
+   "stats_json": {
+    "sessions": 84957,
+    "tokens": 1621042580,
+    "bytes": 7945598711,
+    "removed": null
+   }
+  }
+ },
+ "dev": {
+  "train": {
+   "stats": {
+    "sessions": 48035,
+    "tokens": 2067548737,
+    "bytes": 8344468149,
+    "repos": 3447
+   },
+   "tokens_bin_bytes": 8270194948,
+   "offsets_sha256": "b651c2d3e7eb28bc0db9b3af59ae0315c3e6358628df7a595fc987688001018b",
+   "tokens_bin_sha256": "88566c7d5b6140255dffc56c5f73e288039abe6db227e52029eab4bca89219bf"
+  },
+  "dev": {
+   "stats": {
+    "sessions": 495,
+    "tokens": 16191950,
+    "bytes": 65555631,
+    "repos": 66
+   },
+   "tokens_bin_bytes": 64767800,
+   "offsets_sha256": "b85bbe8d4f16366862fa9841ed727ea903c17b7d0df4f82ae0e0c17943b1c132",
+   "tokens_bin_sha256": "4fffc9577d293b2f1a9f0244ed4d91803d74fb6afaffcc338a7324e90d90a006"
+  },
+  "tokenizer_sha256": "881c9c36c359e1617afef6f7583403567931b7b4f43f6552d2b2155a131650a2"
+ }
+}

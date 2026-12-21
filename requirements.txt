@@ -1,0 +1,13 @@
+# Training and scoring, pinned to the environment the cluster runs used (Python 3.12.11, CUDA 12.8 wheels).
+# pip install -r requirements.txt     (needs Linux x86_64, an NVIDIA driver for CUDA 12.8, and gcc for torch.compile)
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.10.0+cu128
+triton==3.6.0
+numpy==2.5.5
+tokenizers==0.23.3
+kernels==0.19.1
+huggingface_hub==2.5.0
+safetensors==0.8.0
+packaging==26.4
+# optional: only if a trainer is started with --wandb NAME (offline mode)
+wandb==0.26.0

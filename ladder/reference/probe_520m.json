@@ -1,0 +1,9 @@
+{
+ "what": "published baseline ladder run 520m (start gain 1.0, seed 0): training loss at steps <= 50, for the probe in scripts/run_ladder.sh",
+ "loss": {
+  "1": 12.227699279785156,
+  "2": 12.219382286071777,
+  "3": 12.147852897644043,
+  "50": 10.874881744384766
+ }
+}

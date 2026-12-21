@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "description": "All 21 sources of the SWE-PreTrain full training mix in main-line concatenation order.",
+  "eval_splits_decontaminated_against": [
+    "dev/dev",
+    "final/dev",
+    "final/heldout"
+  ],
+  "auxiliary_datasets": {
+    "scale_swe_meta": {
+      "dataset_id": "AweAI-Team/Scale-SWE",
+      "revision": "main",
+      "path_patterns": [
+        "processed_to_upload.jsonl"
+      ],
+      "license": "CC-BY-4.0",
+      "purpose": "Task metadata table mapping Scale-SWE instance_id to GitHub owner/repo for final split and source a."
+    },
+    "tokenizer": {
+      "repo_id": "marin-community/marin-tokenizer",
+      "repo_type": "model",
+      "revision": "main",
+      "path_patterns": [
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "special_tokens_map.json"
+      ],
+      "license": "Llama-3-Community"
+    }
+  },
+  "sources": [
+    {
+      "source": "train",
+      "order": 1,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "v1.1",
+      "path_patterns": [
+        "data/openhands/deepseek_v4_flash_0731/*/*.parquet"
+      ],
+      "raw_subdir": "openhands/deepseek_v4_flash_0731",
+      "harness": "openhands",
+      "model": "DeepSeek-V4-Flash-0731",
+      "license": "CC-BY-4.0",
+      "converter": "flash_split",
+      "expected_sessions": 48035,
+      "expected_bytes": 8344468149,
+      "expected_tokens": 2067548737
+    },
+    {
+      "source": "a",
+      "order": 2,
+      "dataset_id": "AweAI-Team/Scale-SWE-Distilled-DeepSeek-v4-Pro-High-41k",
+      "revision": "cf6eb6188051a85fa34ebd91cae1956352f0e78d",
+      "metadata_dataset_id": "AweAI-Team/Scale-SWE",
+      "path_patterns": [
+        "scale_swe_merged_score1_n41057_20260611_094619_v2_sft.jsonl"
+      ],
+      "raw_subdir": "scale_swe_distilled_pro",
+      "harness": "openhands",
+      "model": "DeepSeek-V4-Pro-High",
+      "license": "CC-BY-4.0",
+      "converter": "pro_extra_a",
+      "expected_sessions": 34803,
+      "expected_bytes": 4881260777,
+      "expected_tokens": 1260739623
+    },
+    {
+      "source": "b1",
+      "order": 3,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/openhands/qwen38_flash_next/*/*.parquet",
+        "data/openhands/qwen38_flash_next/*/*/*.parquet"
+      ],
+      "raw_subdir": "openhands/qwen38_flash_next",
+      "harness": "openhands",
+      "model": "Qwen3.8-Flash-Next",
+      "license": "CC-BY-4.0",
+      "converter": "openhands_extra_b",
+      "expected_sessions": 72219,
+      "expected_bytes": 14906858507,
+      "expected_tokens": 3758377970
+    },
+    {
+      "source": "b2",
+      "order": 4,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/openhands/qwen35_122b/*/*.parquet"
+      ],
+      "raw_subdir": "openhands/qwen35_122b",
+      "harness": "openhands",
+      "model": "Qwen3.5-122B",
+      "license": "CC-BY-4.0",
+      "converter": "openhands_extra_b",
+      "expected_sessions": 38841,
+      "expected_bytes": 9447110792,
+      "expected_tokens": 2455561958
+    },
+    {
+      "source": "b3",
+      "order": 5,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/openhands/minimax_m25/*/*.parquet"
+      ],
+      "raw_subdir": "openhands/minimax_m25",
+      "harness": "openhands",
+      "model": "MiniMax-M2.5",
+      "license": "CC-BY-4.0",
+      "converter": "openhands_extra_b",
+      "expected_sessions": 37571,
+      "expected_bytes": 7809391194,
+      "expected_tokens": 2021609351
+    },
+    {
+      "source": "b4",
+      "order": 6,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/openhands/qwen38_27b/*/*.parquet"
+      ],
+      "raw_subdir": "openhands/qwen38_27b",
+      "harness": "openhands",
+      "model": "Qwen3.8-27B",
+      "license": "CC-BY-4.0",
+      "converter": "openhands_extra_b",
+      "expected_sessions": 24042,
+      "expected_bytes": 7687380989,
+      "expected_tokens": 1969369701
+    },
+    {
+      "source": "b5",
+      "order": 7,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/openhands/qwen36_27b/*/*.parquet"
+      ],
+      "raw_subdir": "openhands/qwen36_27b",
+      "harness": "openhands",
+      "model": "Qwen3.6-27B",
+      "license": "CC-BY-4.0",
+      "converter": "openhands_extra_b",
+      "expected_sessions": 38181,
+      "expected_bytes": 8996202854,
+      "expected_tokens": 2188818555
+    },
+    {
+      "source": "c1",
+      "order": 8,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/claudecode/qwen38_27b/*/*.parquet"
+      ],
+      "raw_subdir": "claudecode/qwen38_27b",
+      "harness": "claude-code",
+      "model": "Qwen3.8-27B",
+      "license": "CC-BY-4.0",
+      "converter": "other_harness_extra_c",
+      "expected_sessions": 33075,
+      "expected_bytes": 8817022220,
+      "expected_tokens": 2224209375
+    },
+    {
+      "source": "c2",
+      "order": 9,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/claudecode/qwen38_flash_next/*/*.parquet",
+        "data/claudecode/qwen38_flash_next/*/*/*.parquet"
+      ],
+      "raw_subdir": "claudecode/qwen38_flash_next",
+      "harness": "claude-code",
+      "model": "Qwen3.8-Flash-Next",
+      "license": "CC-BY-4.0",
+      "converter": "other_harness_extra_c",
+      "expected_sessions": 96752,
+      "expected_bytes": 16040781542,
+      "expected_tokens": 4007834992
+    },
+    {
+      "source": "c3",
+      "order": 10,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/minisweagent/qwen36_27b/*/*.parquet"
+      ],
+      "raw_subdir": "minisweagent/qwen36_27b",
+      "harness": "mini-swe-agent",
+      "model": "Qwen3.6-27B",
+      "license": "CC-BY-4.0",
+      "converter": "other_harness_extra_c",
+      "expected_sessions": 92609,
+      "expected_bytes": 11468106837,
+      "expected_tokens": 3073850529
+    },
+    {
+      "source": "c4",
+      "order": 11,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/minisweagent/qwen38_27b/*/*.parquet"
+      ],
+      "raw_subdir": "minisweagent/qwen38_27b",
+      "harness": "mini-swe-agent",
+      "model": "Qwen3.8-27B",
+      "license": "CC-BY-4.0",
+      "converter": "other_harness_extra_c",
+      "expected_sessions": 104161,
+      "expected_bytes": 26018847260,
+      "expected_tokens": 6912903863
+    },
+    {
+      "source": "c5",
+      "order": 12,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/minisweagent/qwen38_flash_next/*/*.parquet",
+        "data/minisweagent/qwen38_flash_next/*/*/*.parquet"
+      ],
+      "raw_subdir": "minisweagent/qwen38_flash_next",
+      "harness": "mini-swe-agent",
+      "model": "Qwen3.8-Flash-Next",
+      "license": "CC-BY-4.0",
+      "converter": "other_harness_extra_c",
+      "expected_sessions": 100051,
+      "expected_bytes": 14948178959,
+      "expected_tokens": 3808028471
+    },
+    {
+      "source": "c6",
+      "order": 13,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/opencode/qwen38_27b/*/*.parquet"
+      ],
+      "raw_subdir": "opencode/qwen38_27b",
+      "harness": "opencode",
+      "model": "Qwen3.8-27B",
+      "license": "CC-BY-4.0",
+      "converter": "other_harness_extra_c",
+      "expected_sessions": 34353,
+      "expected_bytes": 9640126110,
+      "expected_tokens": 2462487605
+    },
+    {
+      "source": "c7",
+      "order": 14,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/opencode/qwen38_flash_next/*/*.parquet",
+        "data/opencode/qwen38_flash_next/*/*/*.parquet"
+      ],
+      "raw_subdir": "opencode/qwen38_flash_next",
+      "harness": "opencode",
+      "model": "Qwen3.8-Flash-Next",
+      "license": "CC-BY-4.0",
+      "converter": "other_harness_extra_c",
+      "expected_sessions": 98519,
+      "expected_bytes": 15377439097,
+      "expected_tokens": 3825854926
+    },
+    {
+      "source": "c8",
+      "order": 15,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/sweagent/minimax_m25/*/*.parquet"
+      ],
+      "raw_subdir": "sweagent/minimax_m25",
+      "harness": "swe-agent",
+      "model": "MiniMax-M2.5",
+      "license": "CC-BY-4.0",
+      "converter": "other_harness_extra_c",
+      "expected_sessions": 44362,
+      "expected_bytes": 10602397400,
+      "expected_tokens": 2688175088
+    },
+    {
+      "source": "c9",
+      "order": 16,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/sweagent/qwen35_122b/*/*.parquet"
+      ],
+      "raw_subdir": "sweagent/qwen35_122b",
+      "harness": "swe-agent",
+      "model": "Qwen3.5-122B",
+      "license": "CC-BY-4.0",
+      "converter": "other_harness_extra_c",
+      "expected_sessions": 19936,
+      "expected_bytes": 6409572758,
+      "expected_tokens": 1600154231
+    },
+    {
+      "source": "c10",
+      "order": 17,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/sweagent/qwen36_27b/*/*.parquet"
+      ],
+      "raw_subdir": "sweagent/qwen36_27b",
+      "harness": "swe-agent",
+      "model": "Qwen3.6-27B",
+      "license": "CC-BY-4.0",
+      "converter": "other_harness_extra_c",
+      "expected_sessions": 74727,
+      "expected_bytes": 18773127424,
+      "expected_tokens": 4754353287
+    },
+    {
+      "source": "c11",
+      "order": 18,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/sweagent/qwen38_27b/*/*.parquet"
+      ],
+      "raw_subdir": "sweagent/qwen38_27b",
+      "harness": "swe-agent",
+      "model": "Qwen3.8-27B",
+      "license": "CC-BY-4.0",
+      "converter": "other_harness_extra_c",
+      "expected_sessions": 31700,
+      "expected_bytes": 15512102254,
+      "expected_tokens": 3890169731
+    },
+    {
+      "source": "c12",
+      "order": 19,
+      "dataset_id": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "path_patterns": [
+        "data/sweagent/qwen38_flash_next/*/*.parquet",
+        "data/sweagent/qwen38_flash_next/*/*/*.parquet"
+      ],
+      "raw_subdir": "sweagent/qwen38_flash_next",
+      "harness": "swe-agent",
+      "model": "Qwen3.8-Flash-Next",
+      "license": "CC-BY-4.0",
+      "converter": "other_harness_extra_c",
+      "expected_sessions": 100660,
+      "expected_bytes": 20884376924,
+      "expected_tokens": 5249493704
+    },
+    {
+      "source": "d1",
+      "order": 20,
+      "dataset_id": "nvidia/Nemotron-SFT-Agentic-v4",
+      "revision": "18b60c5a9925a85b6c45a6b6ca53e57a18701a51",
+      "path_patterns": [
+        "data/tool_calling.jsonl"
+      ],
+      "raw_subdir": "tool_calling",
+      "harness": "synthetic-tool-calling",
+      "model": "Qwen3.5-397B-A17B / GLM-5.2",
+      "license": "OpenMDW-1.1",
+      "license_notes": "Persona grounding derived from nvidia/Nemotron-Personas-USA (CC-BY-4.0).",
+      "converter": "nemotron_extra_d",
+      "expected_sessions": 547005,
+      "expected_bytes": 10457167605,
+      "expected_tokens": 2810045214
+    },
+    {
+      "source": "d2",
+      "order": 21,
+      "dataset_id": "nvidia/Nemotron-SFT-Agentic-v4",
+      "revision": "18b60c5a9925a85b6c45a6b6ca53e57a18701a51",
+      "path_patterns": [
+        "data/knowledge_agent.jsonl"
+      ],
+      "raw_subdir": "knowledge_agent",
+      "harness": "synthetic-knowledge-agent",
+      "model": "Qwen3.5-397B-A17B / GLM-5.2",
+      "license": "OpenMDW-1.1",
+      "license_notes": "Persona grounding derived from nvidia/Nemotron-Personas-USA (CC-BY-4.0).",
+      "converter": "nemotron_extra_d",
+      "expected_sessions": 84957,
+      "expected_bytes": 7945598711,
+      "expected_tokens": 1621042580
+    }
+  ]
+}

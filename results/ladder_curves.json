@@ -1,0 +1,212 @@
+{
+ "130m_g0.25": {
+  "total_steps": 123311,
+  "latest_ckpt_step": 123311,
+  "curve": [
+   {
+    "step": 12331,
+    "tokens_seen": 6464995328,
+    "bpb_tool_args": 0.2964183687626419
+   },
+   {
+    "step": 24662,
+    "tokens_seen": 12929990656,
+    "bpb_tool_args": 0.29167493560755475
+   },
+   {
+    "step": 36993,
+    "tokens_seen": 19394985984,
+    "bpb_tool_args": 0.277461561511213
+   },
+   {
+    "step": 49324,
+    "tokens_seen": 25859981312,
+    "bpb_tool_args": 0.2615323605949601
+   },
+   {
+    "step": 61656,
+    "tokens_seen": 32325500928,
+    "bpb_tool_args": 0.24171477286432846
+   },
+   {
+    "step": 73987,
+    "tokens_seen": 38790496256,
+    "bpb_tool_args": 0.22846667744943203
+   },
+   {
+    "step": 86318,
+    "tokens_seen": 45255491584,
+    "bpb_tool_args": 0.21486848913714884
+   },
+   {
+    "step": 98649,
+    "tokens_seen": 51720486912,
+    "bpb_tool_args": 0.19957343432889427
+   },
+   {
+    "step": 110980,
+    "tokens_seen": 58185482240,
+    "bpb_tool_args": 0.18505709756609623
+   },
+   {
+    "step": 123311,
+    "tokens_seen": 64650477568,
+    "bpb_tool_args": 0.17096115577960966
+   }
+  ]
+ },
+ "130m_g0.25_s1": {
+  "total_steps": 123311,
+  "latest_ckpt_step": 123311,
+  "curve": [
+   {
+    "step": 12331,
+    "tokens_seen": 6464995328,
+    "bpb_tool_args": 0.29134610315559484
+   },
+   {
+    "step": 24662,
+    "tokens_seen": 12929990656,
+    "bpb_tool_args": 0.2850205153479686
+   },
+   {
+    "step": 36993,
+    "tokens_seen": 19394985984,
+    "bpb_tool_args": 0.2748960448710103
+   },
+   {
+    "step": 49324,
+    "tokens_seen": 25859981312,
+    "bpb_tool_args": 0.25573830450231555
+   },
+   {
+    "step": 61656,
+    "tokens_seen": 32325500928,
+    "bpb_tool_args": 0.24369567820307023
+   },
+   {
+    "step": 73987,
+    "tokens_seen": 38790496256,
+    "bpb_tool_args": 0.2279441928434141
+   },
+   {
+    "step": 86318,
+    "tokens_seen": 45255491584,
+    "bpb_tool_args": 0.2136920265065162
+   },
+   {
+    "step": 98649,
+    "tokens_seen": 51720486912,
+    "bpb_tool_args": 0.1990094532097624
+   },
+   {
+    "step": 110980,
+    "tokens_seen": 58185482240,
+    "bpb_tool_args": 0.18667943792192976
+   },
+   {
+    "step": 123311,
+    "tokens_seen": 64650477568,
+    "bpb_tool_args": 0.17140239479475622
+   }
+  ]
+ },
+ "130m_g1.0_s1": {
+  "total_steps": 123311,
+  "latest_ckpt_step": 123311,
+  "curve": [
+   {
+    "step": 12331,
+    "tokens_seen": 6464995328,
+    "bpb_tool_args": 0.2940314759591792
+   },
+   {
+    "step": 24662,
+    "tokens_seen": 12929990656,
+    "bpb_tool_args": 0.2865316964124745
+   },
+   {
+    "step": 36993,
+    "tokens_seen": 19394985984,
+    "bpb_tool_args": 0.2779858078038035
+   },
+   {
+    "step": 49324,
+    "tokens_seen": 25859981312,
+    "bpb_tool_args": 0.25416827686926885
+   },
+   {
+    "step": 61656,
+    "tokens_seen": 32325500928,
+    "bpb_tool_args": 0.24506198131120227
+   },
+   {
+    "step": 73987,
+    "tokens_seen": 38790496256,
+    "bpb_tool_args": 0.22849148278890347
+   },
+   {
+    "step": 86318,
+    "tokens_seen": 45255491584,
+    "bpb_tool_args": 0.21572369556202958
+   },
+   {
+    "step": 98649,
+    "tokens_seen": 51720486912,
+    "bpb_tool_args": 0.2014968580349247
+   },
+   {
+    "step": 110980,
+    "tokens_seen": 58185482240,
+    "bpb_tool_args": 0.18643739915556878
+   },
+   {
+    "step": 123311,
+    "tokens_seen": 64650477568,
+    "bpb_tool_args": 0.17369684244002775
+   }
+  ]
+ },
+ "300m_g0.25": {
+  "total_steps": 123311,
+  "latest_ckpt_step": 61656,
+  "curve": [
+   {
+    "step": 12331,
+    "tokens_seen": 6464995328,
+    "bpb_tool_args": 0.22750650860384314
+   },
+   {
+    "step": 24662,
+    "tokens_seen": 12929990656,
+    "bpb_tool_args": 0.2184904309793417
+   },
+   {
+    "step": 36993,
+    "tokens_seen": 19394985984,
+    "bpb_tool_args": 0.20437915603323445
+   },
+   {
+    "step": 49324,
+    "tokens_seen": 25859981312,
+    "bpb_tool_args": 0.19523370730570344
+   },
+   {
+    "step": 61656,
+    "tokens_seen": 32325500928,
+    "bpb_tool_args": 0.18152193835699598
+   }
+  ]
+ },
+ "520m_g0.25": {
+  "total_steps": 61655,
+  "latest_ckpt_step": 7740,
+  "curve": [
+   {
+    "step": 6166,
+    "tokens_seen": 6465519616,
+    "bpb_tool_args": 0.19081954922855612
+   }
+  ]
+ }
+}

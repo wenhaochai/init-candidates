@@ -1,0 +1,5 @@
+# scripts/prepare_data.sh (data_pipeline/ and ladder/tokenize_extra.py); also needs the `pigz` binary (apt install pigz)
+numpy==2.5.5
+pyarrow==26.0.1
+tokenizers==0.23.3
+huggingface_hub==2.5.0

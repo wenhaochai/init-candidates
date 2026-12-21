@@ -1,0 +1,80 @@
+--- cluster/nanotb_orig/judge.py	2026-12-14 03:20:52.728117000 -0500
++++ nanotb/judge.py	2026-12-20 20:08:14.591363000 -0500
+@@ -1179,7 +1179,7 @@
+     sys.exit(0 if res["ok"] else 1)
+ 
+ 
+-INIT_STORE = os.environ.get("NANOTB_INIT_STORE", "/scratch/gpfs/KARTHIKN/wc9403/marin_store_big/nanotb_overtrain_inkling")
++INIT_STORE = os.environ.get("NANOTB_INIT_STORE", "./data/init_store")
+ 
+ 
+ def _run_init_gen(sub_code, ink, tok_dir, size, seed, work, logf, nanotb_pkg_root, timeout, log_dir):
+--- cluster/nanotb_orig/appl.py	2026-12-13 01:54:26.772525000 -0500
++++ nanotb/appl.py	2026-12-20 20:08:14.592213000 -0500
+@@ -22,8 +22,8 @@
+ 
+ import numpy as np
+ 
+-TOOLKIT = "/scratch/gpfs/KARTHIKN/wc9403/tools/AgenticPPL"
+-TOKDIR = "/scratch/gpfs/KARTHIKN/wc9403/marin_store_big/synth_analysis/agent_corpus_chat/tokenizer"
++TOOLKIT = os.environ.get("NANOTB_APPL_TOOLKIT", "./data/AgenticPPL")
++TOKDIR = os.environ.get("NANOTB_APPL_TOKDIR", "./data/dev/tokenizer")
+ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ if TOOLKIT not in sys.path:
+     sys.path.insert(0, TOOLKIT)
+--- cluster/ladder/scorer_orig/appl.py	2026-12-01 22:02:17.423030000 -0500
++++ ladder/scorer/nanotb/appl.py	2026-12-20 20:08:14.592806000 -0500
+@@ -22,8 +22,8 @@
+ 
+ import numpy as np
+ 
+-TOOLKIT = "/scratch/gpfs/KARTHIKN/wc9403/tools/AgenticPPL"
+-TOKDIR = "/scratch/gpfs/KARTHIKN/wc9403/marin_store_big/synth_analysis/agent_corpus_chat/tokenizer"
++TOOLKIT = os.environ.get("NANOTB_APPL_TOOLKIT", "./data/AgenticPPL")
++TOKDIR = os.environ.get("NANOTB_APPL_TOKDIR", "./data/dev/tokenizer")
+ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ if TOOLKIT not in sys.path:
+     sys.path.insert(0, TOOLKIT)
+--- cluster/ladder/train_ot.py	2026-12-19 17:29:53.085349000 -0500
++++ ladder/train_ot.py	2026-12-20 20:08:14.593586000 -0500
+@@ -36,9 +36,9 @@
+ sys.path.insert(0, os.path.join(HERE, "code"))
+ import model as M  # noqa: E402
+ 
+-TOKENIZER = "/scratch/gpfs/KARTHIKN/wc9403/marin_store_big/nanotb_public/dev/tokenizer/tokenizer.json"
+-DEV = "/scratch/gpfs/KARTHIKN/wc9403/marin_store_big/nanotb_public/dev"
+-STORE = "/scratch/gpfs/KARTHIKN/wc9403/marin_store_big/nanotb_overtrain"
++TOKENIZER = os.path.join(os.environ.get("DATA_DIR", "./data"), "dev", "tokenizer", "tokenizer.json")
++DEV = os.path.join(os.environ.get("DATA_DIR", "./data"), "dev")
++STORE = os.path.join(os.environ.get("DATA_DIR", "./data"), "store")
+ EXTRA = ["a", "b1", "b2", "b3", "b4", "b5"] + [f"c{i}" for i in range(1, 13)] + ["d1", "d2"]
+ 
+ # Marin's SIZES (hidden, inter, layers, heads, kv, batch in 4096-token sequences, lr, adam_lr, eps, momentum, warmup, mgn)
+--- cluster/ladder/run_ot.py	2026-12-19 01:59:47.209115000 -0500
++++ ladder/run_ot.py	2026-12-20 20:08:14.594336000 -0500
+@@ -17,8 +17,8 @@
+ 
+ HERE = os.path.dirname(os.path.abspath(__file__))
+ REPO = os.path.dirname(os.path.dirname(HERE))
+-LIVE = "/scratch/gpfs/KARTHIKN/wc9403/project/nanotb/live/versions/20261201-232053-dump"   # the scorer of the published ladder curves
+-DEV_SESSIONS = "/scratch/gpfs/KARTHIKN/wc9403/marin_store_big/nanotb_public/dev/dev/sessions.jsonl.gz"
++LIVE = os.environ.get("LADDER_SCORER", os.path.join(HERE, "scorer"))   # the scorer of the published ladder curves
++DEV_SESSIONS = os.path.join(os.environ.get("DATA_DIR", "./data"), "dev", "dev", "sessions.jsonl.gz")
+ PY = sys.executable
+ 
+ 
+--- cluster/ladder/tokenize_extra.py	2026-12-19 02:00:23.362488000 -0500
++++ ladder/tokenize_extra.py	2026-12-20 20:08:14.595042000 -0500
+@@ -20,9 +20,9 @@
+ import numpy as np
+ from tokenizers import Tokenizer
+ 
+-SRC = "/scratch/gpfs/KARTHIKN/wc9403/marin_store_big/nanotb_public/dev/train/extra"
+-OUT = "/scratch/gpfs/KARTHIKN/wc9403/marin_store_big/nanotb_overtrain"
+-TOK = "/scratch/gpfs/KARTHIKN/wc9403/marin_store_big/nanotb_public/dev/tokenizer/tokenizer.json"
++SRC = os.path.join(os.environ.get("DATA_DIR", "./data"), "extra")
++OUT = os.path.join(os.environ.get("DATA_DIR", "./data"), "store")
++TOK = os.path.join(os.environ.get("DATA_DIR", "./data"), "dev", "tokenizer", "tokenizer.json")
+ BOS, EOS = 128000, 128001
+ 
+ 

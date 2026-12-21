@@ -1,0 +1,173 @@
+{
+  "description": "Post-inspection session IDs removed because the candidate repository shared upstream code with an evaluation repository.",
+  "drops": {
+    "a": [
+      "x/08c8166d5311ed28",
+      "x/36796eb9e9b8350b",
+      "x/59724e4bfcca994a",
+      "x/a6c818b098f7e897",
+      "x/a7db46625a679711",
+      "x/b2e227407f6848a3",
+      "x/d1714e4eee41d97c",
+      "x/f08ba355000d8511"
+    ],
+    "b1": [
+      "x/e26fae0d99d1ed39"
+    ],
+    "c1": [
+      "x/28696f2cd1698b6b",
+      "x/2f8451cde14637fd",
+      "x/35ce06bacc501ee4",
+      "x/b5c3bdaa0df798d1"
+    ],
+    "c2": [
+      "x/02235cc08b0a3a83",
+      "x/2dbd5e19a77a0270",
+      "x/31aac72584b4c59c",
+      "x/5062566c8a57838f",
+      "x/643215a231dfca3c",
+      "x/81f1dcdc6befbe02",
+      "x/85bdf03dd59300cb",
+      "x/c4b411b2845108f8",
+      "x/d6838fdd47f5dc1e",
+      "x/e4aa83c4f2960b6c",
+      "x/faf0539b1cd26460"
+    ],
+    "c3": [
+      "x/0abfffa08550629d",
+      "x/19df032f5eea9b83",
+      "x/21ed9018646e95cc",
+      "x/29b897d80cbaf773",
+      "x/370f8422bd24a3b9",
+      "x/3b456eaa53826f2a",
+      "x/3c06872d542edfc9",
+      "x/6334b5eb01c28526",
+      "x/6ee5fa8ee91ff2f3",
+      "x/8068bb24c1c545e3",
+      "x/8d6e1dec5f811692",
+      "x/9a3ffe35f61bc50d",
+      "x/9d2efc12c3460b64",
+      "x/a146b4386ef00205",
+      "x/aae324bb7c0cc7e6"
+    ],
+    "c4": [
+      "x/0e6c1ff8450c8f85",
+      "x/27e6092580bf0aa1",
+      "x/299c22d2bc8a058a",
+      "x/2bd0d5bd4aa1ea43",
+      "x/2bea628b9f9753d3",
+      "x/33d16126dbd502b6",
+      "x/444571de8e49d4df",
+      "x/47201f48267ebc76",
+      "x/4969c24578137620",
+      "x/571300b33debf26b",
+      "x/6543e66e1fddc91e",
+      "x/671c16344f78f202",
+      "x/6c3a174e42e97720",
+      "x/7495882982e3b4af",
+      "x/76833a9a39af40ed",
+      "x/78392abfd6c2f5f2",
+      "x/84ce2e16d105ef38",
+      "x/85b74db130256910",
+      "x/865156e65c24a1e3",
+      "x/8c39c48ebd3f037c",
+      "x/8ed36570f0947ac9",
+      "x/914e8fb2118cb908",
+      "x/93d92c9f65caec29",
+      "x/a533a8f7dcd02ce0",
+      "x/a7aad2ae317dae79",
+      "x/d5bd52c7307212a6",
+      "x/db0faae3f3f98e99",
+      "x/dbeb8941d103e9bc",
+      "x/dd76cafa163ac5aa",
+      "x/e9d1a1fc3921338e",
+      "x/f4e0809dba727eb5"
+    ],
+    "c5": [
+      "x/16b436c0fbfc8e17",
+      "x/205c58c9d25a8d2e",
+      "x/35dedf818761a46f",
+      "x/55e8e4fa21571555",
+      "x/5a33c0831aa49f61",
+      "x/6d06663943660550",
+      "x/6f9cbed97606ada6",
+      "x/758ee8b3c56447ff",
+      "x/7de003a19b349b75",
+      "x/80646fa76fe93fca",
+      "x/83963daf67b5fac3",
+      "x/8d0bd13705bf50d5",
+      "x/9814bc86e1bb973f",
+      "x/a0c816cbce7d0bfd",
+      "x/b3f3c71ad3bec43a",
+      "x/c987756c8b5712f2",
+      "x/e9c96ec7813ec9bf",
+      "x/eedb6fc50d5f341c",
+      "x/f5e52d98bd59f89c"
+    ],
+    "c6": [
+      "x/286db7877f263aee",
+      "x/5236134ca495ed90",
+      "x/b229e0b5ace60caf",
+      "x/fcdb55a5e56e50de"
+    ],
+    "c7": [
+      "x/0b8f0fc56c88768e",
+      "x/1128160706dbe705",
+      "x/18133163957cf062",
+      "x/1e3af14f26d86e47",
+      "x/3bb39efde7ee9856",
+      "x/476297e6816cc562",
+      "x/4e6d12364dee8812",
+      "x/54bcaa92f7a2c20a",
+      "x/5917b0eff235deed",
+      "x/6504cf38731d4496",
+      "x/90e987ec98ff6646",
+      "x/bfb11ca8277d3707",
+      "x/c12a084e3f53392c",
+      "x/c28927f4f94151d7",
+      "x/d3263dc448a6ae4c",
+      "x/f7e46f72da6bf8a6"
+    ],
+    "c8": [
+      "x/1499023d54748cdd",
+      "x/30e8584e6829d69e",
+      "x/3cfd837e852f8e2b",
+      "x/501e4acaff9a9568",
+      "x/5469ae2c72f3cfdf",
+      "x/5a745ca56bfc6402",
+      "x/907f90c9271840e4",
+      "x/aa85089084fa36a2",
+      "x/b27682829ce61954"
+    ],
+    "c9": [
+      "x/8a61a410ddb13151"
+    ],
+    "c10": [
+      "x/31fcae16270620f7",
+      "x/5305f9dd74a7e3bd",
+      "x/58ef9432f21cb5af",
+      "x/97658d552400b795",
+      "x/a45d5039e4ffcfc0"
+    ],
+    "c11": [
+      "x/0b7d3a01928b18c4",
+      "x/86fb5dc08930fd38",
+      "x/9a5cb432855804ad"
+    ],
+    "c12": [
+      "x/0361f9e98e1297e1",
+      "x/336aead1f5b1367a",
+      "x/3aa58b7849a4c792",
+      "x/47dd62aa737d6d90",
+      "x/55d272fede7cfb8c",
+      "x/8fa4b6e26f3359cd",
+      "x/9548f05ea2866f4c",
+      "x/af9c9fd78e20a5d8",
+      "x/bb8d7395efc6e03f",
+      "x/cecf635c27471a9f",
+      "x/d1a103dd988cd7e3",
+      "x/f2456a69e1751c2d",
+      "x/f9fc4ca56957bbdd"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+ "what": "published baseline ladder run 520m (start gain 1.0, seed 0; not run in this study): Dev AgenticBPB (bpb_tool_args) per eval step",
+ "curve": [
+  {
+   "step": 6166,
+   "tokens_seen": 6465519616,
+   "bpb_tool_args": 0.20019330715339007
+  },
+  {
+   "step": 12331,
+   "tokens_seen": 12929990656,
+   "bpb_tool_args": 0.17875352538741207
+  },
+  {
+   "step": 18496,
+   "tokens_seen": 19394461696,
+   "bpb_tool_args": 0.16725581065593212
+  },
+  {
+   "step": 24662,
+   "tokens_seen": 25859981312,
+   "bpb_tool_args": 0.15851984972537347
+  },
+  {
+   "step": 30828,
+   "tokens_seen": 32325500928,
+   "bpb_tool_args": 0.14523140214427366
+  },
+  {
+   "step": 36993,
+   "tokens_seen": 38789971968,
+   "bpb_tool_args": 0.13321796760781604
+  },
+  {
+   "step": 43158,
+   "tokens_seen": 45254443008,
+   "bpb_tool_args": 0.12191904191541754
+  },
+  {
+   "step": 49324,
+   "tokens_seen": 51719962624,
+   "bpb_tool_args": 0.11132255214049969
+  },
+  {
+   "step": 55490,
+   "tokens_seen": 58185482240,
+   "bpb_tool_args": 0.10458061826237239
+  },
+  {
+   "step": 61655,
+   "tokens_seen": 64649953280,
+   "bpb_tool_args": 0.10263503530629886
+  }
+ ]
+}
