@@ -54,7 +54,7 @@ def main():
     ap.add_argument("--raw-dir", default=None, help="Destination directory for Open-SWE-Traces parquet files")
     ap.add_argument("--tokenizer-dir", default=None, help="Destination directory for tokenizer.json")
     ap.add_argument("--dataset-repo", default="nvidia/Open-SWE-Traces")
-    ap.add_argument("--revision", default="v1.1", help="Git revision or tag of nvidia/Open-SWE-Traces")
+    ap.add_argument("--revision", default="4fa4c2ae9afc6b397bc50391d43450c79993c138", help="Git revision of nvidia/Open-SWE-Traces (the v1.1 data; the v1.1 tag was removed upstream)")
     ap.add_argument("--tokenizer-repo", default="marin-community/marin-tokenizer")
     ap.add_argument(
         "--kernels-only",
@@ -91,6 +91,7 @@ def main():
         print(f"Downloading {a.tokenizer_repo} into {a.tokenizer_dir} ...")
         snapshot_download(
             repo_id=a.tokenizer_repo,
+            revision="a5ca45f2feb6c959bd87b81689aa7279b5bdcaa2",
             repo_type="model",
             local_dir=a.tokenizer_dir,
             allow_patterns=["tokenizer.json", "tokenizer_config.json", "special_tokens_map.json"],

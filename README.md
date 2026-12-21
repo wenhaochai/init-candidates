@@ -48,6 +48,8 @@ bash scripts/prepare_data.sh full      # + the ladder: ~124 GB of downloads, ~68
 
 `full` adds the 20 extra sources of the ladder's 21-source mix (`a`, `b1`-`b5`, `c1`-`c12`, `d1`, `d2`; 1,708,524 sessions): `data_pipeline/build_extra.py` removes every session that shares a repository, a task or a long string with the three evaluation splits, writes `DATA_DIR/extra/<s>/sessions.jsonl.gz`, and `ladder/tokenize_extra.py` tokenizes each into `DATA_DIR/store/<s>/`. Train plus the 20 sources hold 1,756,559 sessions and 64,650,629,491 tokens: one epoch of the ladder. `data_pipeline/README.md` gives every source with its dataset revision and licence (CC BY 4.0; OpenMDW-1.1 for `d1`, `d2`).
 
+Every Hugging Face download is pinned to a commit SHA (`data_pipeline/mix_sources.json`, `data_pipeline/download_dev.py`). The dev data is `nvidia/Open-SWE-Traces` commit `4fa4c2ae9afc`: it holds the v1.1 files, and the `v1.1` tag itself was removed upstream in December 2026. Later commits re-chunk the parquet files and redact two strings in files that no source here reads.
+
 `scripts/verify_data.py dev|full` (run at the end of `prepare_data.sh`) checks the result against `data_checksums.json`: per split and source the session, token and byte counts, the `tokens.bin` size, the SHA-256 of `offsets.npy`, and the SHA-256 of `tokens.bin` for the two dev splits and of `tokenizer.json`. The public pipeline was verified byte-identical to the data the runs read (`data_pipeline/README.md`, "Verification and Exactness").
 
 ## Smoke test (run first)

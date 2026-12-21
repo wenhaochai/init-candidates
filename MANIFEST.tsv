@@ -1,5 +1,6 @@
 # Every vendored code file: its SHA-256 here, how it relates to the file that ran, and that file's SHA-256.
 # status: identical = byte copy; path-edited = only absolute-path constants changed (cluster/PATH_EDITS.diff); new = written for this repo.
+# revision-pinned = Hugging Face revisions changed from tags/branches to commit SHAs (the v1.1 tag of nvidia/Open-SWE-Traces was removed upstream), nothing else.
 # source: nanotb-init = the study's private research repo (branch init-rule, commit 6953b8ad28658edc5e3fd497ddf98910a84ebaea); swe-pretrain = the public SWE-PreTrain repo.
 # git: committed = the source file equals the blob at that commit.
 path	sha256	status	source	source_sha256	git
@@ -19,9 +20,9 @@ data_pipeline/build_mix.py	bc625869b4b5d238c193a3d04378c6cc330fa54a8971f08c0aa88
 data_pipeline/build_splits.py	9adcdef6dad006ab2991e1c95aaca9d882e4fdf5037bdfd70137ce7abd5754e8	identical	swe-pretrain@3790e6b:data/build_splits.py	9adcdef6dad006ab2991e1c95aaca9d882e4fdf5037bdfd70137ce7abd5754e8	committed
 data_pipeline/build_splits_fast.py	5ca19706a7f05ba8f9b4a7f095b9c6428044b31d9457f05e237dc84e436b7ba5	identical	swe-pretrain@3790e6b:data/build_splits_fast.py	5ca19706a7f05ba8f9b4a7f095b9c6428044b31d9457f05e237dc84e436b7ba5	committed
 data_pipeline/convert.py	b2d0407a700878fb34c2f01ee530d073080828289df1d5c2e2bc60528a3213be	identical	swe-pretrain@3790e6b:data/convert.py	b2d0407a700878fb34c2f01ee530d073080828289df1d5c2e2bc60528a3213be	committed
-data_pipeline/download_dev.py	65b7960a7c182e2e3ba901e0f572b862354f07c5b86ec444bbf735838d8c454c	identical	swe-pretrain@3790e6b:data/download_dev.py	65b7960a7c182e2e3ba901e0f572b862354f07c5b86ec444bbf735838d8c454c	committed
+data_pipeline/download_dev.py	e08fdf3b93b47d33f1fcc895babcaf1bef1ec3948953aa48db0b33c17ca4915c	revision-pinned	swe-pretrain@3790e6b:data/download_dev.py	65b7960a7c182e2e3ba901e0f572b862354f07c5b86ec444bbf735838d8c454c	committed
 data_pipeline/download_mix.py	301c7b779fdd785bb6d9fad7991d02d428badbb1e5715b3b7811e8ecaaae89ed	identical	swe-pretrain@3790e6b:data/download_mix.py	301c7b779fdd785bb6d9fad7991d02d428badbb1e5715b3b7811e8ecaaae89ed	committed
-data_pipeline/mix_sources.json	2f9ee47c29f54f257b6f91421e78d3e6be8a9a0eff003593f1e5e0ebd6249cdf	identical	swe-pretrain@3790e6b:data/mix_sources.json	2f9ee47c29f54f257b6f91421e78d3e6be8a9a0eff003593f1e5e0ebd6249cdf	committed
+data_pipeline/mix_sources.json	467dd606b272004137493e6b1ff51eebf505b6554e48a2f58a968107e8c6294b	revision-pinned	swe-pretrain@3790e6b:data/mix_sources.json	2f9ee47c29f54f257b6f91421e78d3e6be8a9a0eff003593f1e5e0ebd6249cdf	committed
 data_pipeline/upstream_overlap_drops.json	1504b6b15e90c9539a337b285d01979f801e89ff0ed21477cca496ae22b6a31d	identical	swe-pretrain@3790e6b:data/upstream_overlap_drops.json	1504b6b15e90c9539a337b285d01979f801e89ff0ed21477cca496ae22b6a31d	committed
 gain/SHA256SUMS	6847ef503c56543e6cfd2ea67bcccf158064008057567066a5323de8aebae669	identical	nanotb-init@6953b8a:docs/init/qwen3_gain/SHA256SUMS	6847ef503c56543e6cfd2ea67bcccf158064008057567066a5323de8aebae669	committed
 gain/pa0.0/model.py	24a5bdfd3674904ce4c9464cf5c8761eb25ab5acd9a38777a809e454cba0ab28	identical	nanotb-init@6953b8a:docs/init/qwen3_gain/pa0.0/model.py	24a5bdfd3674904ce4c9464cf5c8761eb25ab5acd9a38777a809e454cba0ab28	committed

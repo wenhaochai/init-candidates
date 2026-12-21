@@ -9,7 +9,7 @@
   "auxiliary_datasets": {
     "scale_swe_meta": {
       "dataset_id": "AweAI-Team/Scale-SWE",
-      "revision": "main",
+      "revision": "d8db20390a936bbda9c96d88b97cc4778dff1481",
       "path_patterns": [
         "processed_to_upload.jsonl"
       ],
@@ -19,7 +19,7 @@
     "tokenizer": {
       "repo_id": "marin-community/marin-tokenizer",
       "repo_type": "model",
-      "revision": "main",
+      "revision": "a5ca45f2feb6c959bd87b81689aa7279b5bdcaa2",
       "path_patterns": [
         "tokenizer.json",
         "tokenizer_config.json",
@@ -33,7 +33,7 @@
       "source": "train",
       "order": 1,
       "dataset_id": "nvidia/Open-SWE-Traces",
-      "revision": "v1.1",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
       "path_patterns": [
         "data/openhands/deepseek_v4_flash_0731/*/*.parquet"
       ],
