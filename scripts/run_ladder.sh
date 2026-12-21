@@ -50,12 +50,13 @@ if [[ ! -e $RUN/ckpt/latest/meta.json ]]; then
   if [ "${PROBE:-1}" = 1 ]; then probe "$OUT_DIR/ladder/probe_$SIZE" || exit 1; rm -rf "$OUT_DIR/ladder/probe_$SIZE/ckpt"; fi
 fi
 export INIT_POST_ATTN=$G
-# run_ot.py exits 0 when every step is trained and every eval scored, 99 when its time window (24 h when no
-# job end time is set in its environment) ends after a checkpoint; then it is simply started again.
+# run_ot.py exits 0 when every step is trained and every eval scored, 99 when its time window ends after a checkpoint.
+# The window is the job's end under Slurm (SLURM_JOB_END_TIME), else 24 h. Without Slurm the script starts it again;
+# under Slurm it exits 99, so the job script can queue the next job (SUBMIT.md, section 4).
 while true; do
   $PY run_ot.py --size "$SIZE" --run "$RUN" --curve "$RUN/curve.jsonl" -- --seed "$SEED"
   rc=$?
   echo "run_ot exit $rc $(date)"
-  [ $rc -eq 99 ] && continue
+  [ $rc -eq 99 ] && [ -z "${SLURM_JOB_END_TIME:-}" ] && continue
   exit $rc
 done

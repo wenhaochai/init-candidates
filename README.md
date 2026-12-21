@@ -1,5 +1,7 @@
 # Qwen3 init study: every candidate experiment
 
+To run the experiments that are not finished yet, follow `SUBMIT.md`.
+
 DATA ACCESS: public. Every training and evaluation file is rebuilt from public Hugging Face datasets (`nvidia/Open-SWE-Traces`, `AweAI-Team/Scale-SWE-Distilled-DeepSeek-v4-Pro-High-41k`, `AweAI-Team/Scale-SWE`, `nvidia/Nemotron-SFT-Agentic-v4`; tokenizer `marin-community/marin-tokenizer`) by `scripts/prepare_data.sh`. The repository holds no data.
 
 The study asks one question: what start value should the learned gain of a residual branch have when the network trains under hyperball optimization (MuonH and AdamH keep every matrix at a fixed norm)? The model is Qwen3 130M with sandwich norm: each layer writes `x + rms_norm(attn(x), g)`, and the gain `g` of that output norm (`post_attn_layernorm`) starts at 1.0 in the baseline. The arms change this start value (0 to 2), the MLP-output gain, the gain's learning rate, the depth (6, 12, 24 layers), the residual design (8 designs with a LayerScale start), the init rule of the matrices, and the training length (short runs of 2.6B tokens, and one epoch of 64.65B tokens at 130M to 1.2B). The metric is Dev AgenticBPB: bits per UTF-8 byte of the command arguments that the agent writes in tool calls (`bpb_tool_args`), on the 495 dev sessions. Lower is better.
@@ -30,6 +32,8 @@ bash scripts/setup_kernels.sh          # FlashAttention-3 kernel into the HF cac
 ```
 
 The runs used Python 3.12.11, torch 2.10.0+cu128, triton 3.6.0, numpy 2.5.5, tokenizers 0.23.3, kernels 0.19.1, huggingface_hub 2.5.0 (all pinned in `requirements.txt`) and the FA3 kernel `kernels-community/flash-attn3` version 1 (revision 7cb368cf, build `torch-stable-abi29-cu128`). `Dockerfile` (optional, untested) starts from `nvcr.io/nvidia/pytorch:25.03-py3` and installs the same pins.
+
+With `uv`, use `uv pip install --index-strategy unsafe-best-match ...`: the PyTorch index also serves some pinned packages at other versions, and uv reads only the first index that has a package.
 
 Every path is an environment variable with a relative default: `DATA_DIR=./data`, `OUT_DIR=./runs`, `NPROC=8`, `HF_HOME` (the HF cache).
 
